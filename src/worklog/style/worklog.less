@@ -1,0 +1,92 @@
+@import '../../styles/variables.less';
+
+// 工作日志页面样式
+.worklog-page {
+  padding: @spacing-xl ;
+  background: @background-color ;
+
+  .page-header {
+    margin-bottom: @spacing-lg ;
+    display: flex ;
+    justify-content: space-between ;
+    align-items: center ;
+
+    .page-title {
+      font-size: 18px ;
+      font-weight: 600 ;
+      color: @text-color ;
+      margin: 0 ;
+    }
+  }
+
+  .editable-text-area {
+    min-height: 40px ;
+    padding: @spacing-sm ;
+    border: 1px dashed @border-color ;
+    border-radius: @border-radius-sm ;
+    cursor: pointer ;
+    background-color: @background-color-light ;
+    transition: all 0.3s ;
+
+    &:hover {
+      border-color: @primary-color ;
+      background-color: @white ;
+    }
+
+    .text-item {
+      margin-bottom: @spacing-xs ;
+      color: @text-color ;
+      line-height: 1.4 ;
+    }
+
+    .placeholder-text {
+      color: #999 ;
+      font-style: italic ;
+    }
+  }
+
+  .date-picker {
+    width: 100% ;
+  }
+
+  // 表格样式
+  .ant-table {
+    background: @white ;
+    
+    .ant-table-thead > tr > th {
+      background: @background-color-light ;
+      color: @text-color ;
+      font-weight: 600 ;
+    }
+
+    .ant-table-tbody > tr > td {
+      background: @white ;
+      color: @text-color ;
+    }
+
+    .ant-table-tbody > tr:hover > td {
+      background: @background-color-light ;
+    }
+  }
+
+  // 按钮样式
+  .ant-btn-primary {
+    background: @primary-color ;
+    border-color: @primary-color ;
+    
+    &:hover {
+      background: lighten(@primary-color, 10%) ;
+      border-color: lighten(@primary-color, 10%) ;
+    }
+  }
+
+  .ant-btn-dangerous {
+    color: @error-color ;
+    border-color: @error-color ;
+    
+    &:hover {
+      background: @error-color ;
+      color: @white ;
+    }
+  }
+}

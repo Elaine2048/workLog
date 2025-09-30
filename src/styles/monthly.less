@@ -1,0 +1,69 @@
+@import './variables.less';
+
+// 月度记录页面样式
+.monthly-page {
+  padding: @spacing-xl ;
+  background: @background-color ;
+
+  .page-header {
+    margin-bottom: @spacing-lg ;
+    display: flex ;
+    align-items: center ;
+    gap: @spacing-md ;
+
+    .page-title {
+      font-size: 18px ;
+      font-weight: 600 ;
+      color: @text-color ;
+      margin: 0 ;
+    }
+
+    .month-picker {
+      margin-left: auto ;
+    }
+  }
+
+  .stats-row {
+    margin-bottom: @spacing-xxl ;
+  }
+
+  // 统计卡片样式
+  .ant-card {
+    background: @white ;
+    border: 1px solid @border-color-light ;
+    box-shadow: @shadow-sm ;
+
+    .ant-statistic {
+      .ant-statistic-title {
+        color: @text-color-secondary ;
+        font-size: @font-size-sm ;
+      }
+
+      .ant-statistic-content {
+        color: @text-color ;
+        font-size: 24px ;
+        font-weight: 600 ;
+      }
+    }
+  }
+
+  // 表格样式
+  .ant-table {
+    background: @white ;
+    
+    .ant-table-thead > tr > th {
+      background: @background-color-light ;
+      color: @text-color ;
+      font-weight: 600 ;
+    }
+
+    .ant-table-tbody > tr > td {
+      background: @white ;
+      color: @text-color ;
+    }
+
+    .ant-table-tbody > tr:hover > td {
+      background: @background-color-light ;
+    }
+  }
+}

@@ -1,0 +1,90 @@
+@import './variables.less';
+
+.calendar-page {
+  padding: 24px;
+  background-color: @background-color-light;
+  min-height: 100vh;
+
+  .calendar-card {
+    .ant-card-body {
+      padding: 24px;
+    }
+  }
+
+  .month-picker-container {
+    margin-bottom: 16px;
+    text-align: center;
+
+    .month-picker {
+      width: 200px;
+    }
+  }
+
+  .work-calendar {
+    .ant-picker-calendar {
+      .ant-picker-calendar-header {
+        background-color: @background-color-light;
+        padding: 16px;
+        border-radius: 8px;
+        margin-bottom: 16px;
+      }
+
+      .ant-picker-calendar-date {
+        border: 1px solid @border-color-base;
+        border-radius: 6px;
+        margin: 2px;
+        transition: all 0.3s ease;
+
+        &:hover {
+          border-color: @primary-color;
+          box-shadow: 0 2px 8px rgba(24, 144, 255, 0.2);
+        }
+
+        &.ant-picker-calendar-date-selected {
+          background-color: @primary-color;
+          border-color: @primary-color;
+          color: white;
+
+          .ant-picker-calendar-date-value {
+            color: white;
+          }
+        }
+
+        .ant-picker-calendar-date-value {
+          font-weight: 500;
+        }
+      }
+    }
+  }
+
+  .calendar-cell-content {
+    margin-top: 4px;
+    
+    .ant-badge {
+      display: block;
+      margin-bottom: 2px;
+      
+      .ant-badge-status-text {
+        font-size: 10px;
+        line-height: 1.2;
+      }
+    }
+  }
+
+  // 响应式设计
+  @media (max-width: 768px) {
+    padding: 16px;
+
+    .work-calendar {
+      .ant-picker-calendar-date {
+        .calendar-cell-content {
+          .ant-badge {
+            .ant-badge-status-text {
+              font-size: 8px;
+            }
+          }
+        }
+      }
+    }
+  }
+}
